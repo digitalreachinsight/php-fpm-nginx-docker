@@ -26,4 +26,8 @@ server {
         expires max;
         log_not_found off;
     }
+
+    # Site-specific access and error logs
+    access_log /tmp/nginx.access.log;
+    error_log /tmp/nginx.error.log warn;    
 }
