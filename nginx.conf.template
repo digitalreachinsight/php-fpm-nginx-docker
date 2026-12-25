@@ -6,7 +6,7 @@ uwsgi_temp_path /tmp/uwsgi_temp;
 
 server {
     listen 8080;
-    server_name localhost;
+    server_name _;
     
     root ${WEB_ROOT};
     index index.php index.html;
